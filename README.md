@@ -23,7 +23,7 @@ A lightweight web application that lets users check real-time weather conditions
    ```
 2. Open the project folder:
    ```bash
-   cd YOUR-REPO-NAME
+   cd Weather-app
    ```
 3. Get a free API key from [OpenWeatherMap](https://openweathermap.org).
 4. Open `index.js` and replace the placeholder with your API key:
